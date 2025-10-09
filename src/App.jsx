@@ -60,7 +60,7 @@ function App() {
     <div className="min-h-screen flex items-center justify-center bg-gray-900 p-4">
       <div className="bg-black rounded-3xl shadow-2xl w-96 flex flex-col overflow-hidden">
         {/* Hamburger Menu & Title ABOVE input */}
-        <div className="flex justify-between items-center bg-black px-6 py-2 mt-8">
+        <div className="flex justify-between items-center bg-black px-6 py-2 mt-7">
           <button
             onClick={() => setShowHistory(!showHistory)}
             className="flex flex-col justify-between h-6 w-6"
@@ -69,7 +69,7 @@ function App() {
             <span className="block h-1 w-full bg-white rounded"></span>
             <span className="block h-1 w-full bg-white rounded"></span>
           </button>
-          <span className="text-white text-lg font-semibold">Calculator</span>
+          <span className="text-white text-lg font-semibold"></span>
           <div className="w-6"></div>
         </div>
 
