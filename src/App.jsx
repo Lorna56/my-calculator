@@ -69,7 +69,7 @@ function App() {
             <span className="block h-1 w-full bg-white rounded"></span>
             <span className="block h-1 w-full bg-white rounded"></span>
           </button>
-          <span className="text-white text-lg font-semibold"></span>
+          <span className="text-white text-lg font-semibold">Calculator</span>
           <div className="w-6"></div>
         </div>
 
